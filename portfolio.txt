@@ -1,0 +1,6 @@
+my stock portfolio
+stock_name: AAPL
+quantity: 10
+individual_investment: $1800
+------------------------------------------
+total_investment: $1800
